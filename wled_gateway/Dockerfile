@@ -1,4 +1,4 @@
-FROM python:3.15-alpine@sha256:bbd1ee7fbacaa4773bb3043ab007801c98685f4b0098083e75e85b5a155e49cb
+FROM python:3.15-alpine@sha256:b46dfd4fb463bacd6f036b9d3aa7022cd407eefcee67e238ae25d8ce5817b4e3
 WORKDIR /app
 # Bounded below 4.0: that major release changes APIs this app uses, and an
 # unpinned install would pick it up silently on the next rebuild.
